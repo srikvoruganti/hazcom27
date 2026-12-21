@@ -1,0 +1,47 @@
+{
+  "organization": "ClearChem Specialty Formulators (Rev. 7 Ready)",
+  "products": [
+    {
+      "sku_id": "CC-01",
+      "product_name": "Isopropyl Alcohol 99%",
+      "material_type": "substance",
+      "ghs_revision": "Rev 7",
+      "hazard_classes": [
+        "Flammable Liquid"
+      ],
+      "sds_date": "2026-05-01",
+      "supplier": "Internal",
+      "container_ml": 1000,
+      "small_container_label_updated": true,
+      "section9_updated": true
+    },
+    {
+      "sku_id": "CC-02",
+      "product_name": "Precision Coating Blend",
+      "material_type": "mixture",
+      "ghs_revision": "Rev 7",
+      "hazard_classes": [
+        "Aerosols"
+      ],
+      "sds_date": "2026-10-15",
+      "supplier": "Internal",
+      "container_ml": 50,
+      "small_container_label_updated": true,
+      "section9_updated": true
+    },
+    {
+      "sku_id": "CC-03",
+      "product_name": "Dielectric Cleaner",
+      "material_type": "mixture",
+      "ghs_revision": "Rev 7",
+      "hazard_classes": [
+        "Eye Irritant"
+      ],
+      "sds_date": "2026-11-02",
+      "supplier": "Internal",
+      "container_ml": 500,
+      "small_container_label_updated": true,
+      "section9_updated": true
+    }
+  ]
+}

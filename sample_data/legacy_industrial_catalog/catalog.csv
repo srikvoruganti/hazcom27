@@ -1,0 +1,11 @@
+sku_id,product_name,material_type,ghs_revision,hazard_classes,sds_date,supplier,container_ml,small_container_label_updated,section9_updated
+CHM-101,Industrial Acetone 99.5%,substance,Rev 3,Flammable Liquid,2022-05-14,Midwest Solvents,1000,false,false
+CHM-102,Silane Calibration Gas,substance,Rev 3,"Flammable Gas, Pyrophoric Gas",2023-01-19,CryoSpec Gases,500,false,false
+CHM-103,Nitrocellulose Wetted 30% IPA,mixture,Rev 3,"Desensitized Explosives, Flammable Solid",2021-11-03,CoatingsTech Corp,4000,false,false
+CHM-104,Non-Flammable Precision Duster,mixture,Rev 3,"Aerosols, Gas Under Pressure",2023-08-22,AeroClean Supply,300,false,false
+CHM-105,Pressurized Urethane Foam Adhesive,mixture,Rev 3,"Chemicals Under Pressure, Skin Sensitizer",2024-02-11,BondPro Industrial,750,false,false
+CHM-106,Cyanoacrylate Precision Vial,mixture,Rev 3,"Skin Irritant, Eye Irritant",2023-06-05,BondPro Industrial,3,false,false
+CHM-107,Silicone Mold Release Sample,mixture,Rev 5,Aerosols,2024-01-10,PolyChem Labs,50,false,false
+CHM-108,Alkaline Degreaser Concentrate,mixture,Rev 3,"Corrosive to Metals, Skin Corrosion",2022-09-30,CleanLine Mfg,20000,true,false
+CHM-109,Hydrochloric Acid 31% Technical,substance,Rev 7,Skin Corrosion,2026-04-12,Midwest Solvents,2500,true,true
+CHM-110,Epoxy Hardener Part B,mixture,Rev 7,Skin Sensitizer,2026-09-18,BondPro Industrial,1000,true,true
